@@ -9,7 +9,7 @@
 ### 🕸️ **SPIDER TRADING**
 
 
-[![Telegram](https://img.shields.io/badge/Message_on_Telegram-@nexastruct-26a5e4?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/nexastruct)
+[![Telegram](https://img.shields.io/badge/Message_on_Telegram-@spidertrading100-26a5e4?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/spidertrading100)
 
 
 
@@ -121,7 +121,7 @@ This can be used as part of notification, monitoring, and trading-operation work
 
 For support, development inquiries, or custom integrations:
 
-**Telegram: [@nexastruct](https://t.me/nexastruct)**
+**Telegram: [@spidertrading100](https://t.me/spidertrading100)**
 
 ### 🌐 API Services
 
@@ -489,7 +489,7 @@ Telegram integration can be used to provide operational notifications and monito
 
 Contact:
 
-**[@nexastruct](https://t.me/nexastruct)**
+**[@spidertrading100](https://t.me/spidertrading100)**
 
 Possible notification workflows include:
 
@@ -738,7 +738,7 @@ For questions, development discussions, custom trading-bot work, or integrations
 
 ### Telegram
 
-**[@nexastruct](https://t.me/nexastruct)**
+**[@spidertrading100](https://t.me/spidertrading100)**
 
 ### Whatsapp
 
